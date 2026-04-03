@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>My Wesbite</title>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<style>
+      * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+      }
+
+      :root {
+       --primary-text-color: #183b56;
+       --secondary-text-color: #577592;
+       --accent-color: #2294ed;
+       --accent-color-dark: #1d69a3;
+       --padding-inline-section: 20px;
+      }
+
+       /* Resets */   
+
+       body {
+            color: var(--primary-text-color);
+       }
+
+       h1 {
+            font-size: 3rem;
+       }
+       h2 {
+            font-size: 2rem;
+       }
+       h3 {
+            font-size: 1.5rem;
+       }
+
+       p {
+            font-size: 1.25rem;
+            color: var(--secondary-text-color);
+            line-height: 1.8rem;
+
+       }
+
+       a {
+            text-decoration: none;
+            display: inline-block;
+
+       }
+
+       ul {
+            list-style: none;
+       }
+
+       /* utility classes */
+
+       .small-bold-text {
+            font-size: 1rem;
+            font-weight: 700;
+       }
+
+       .container {
+            max-width: 1180px;
+            margin-inline: auto;
+            padding-inline: var(--padding-inline-section)
+             
+       }
+
+       .flex {
+            display: flex;
+            align-items: center;
+       }
+
+       .hover-links {
+            color: var(--primary-text-color);
+            transition: 0.4s ease-out;
+       }
+
+       .hover-links:hover {
+             color: var(--accent-color);
+       }
+
+       .primary-button {
+            background-color: var(--accent-color);
+            border-radius: 6px;
+            font-weight: 700;
+            padding: 12px 24px;
+            color: white !important;
+            box-shadow: 0 0 2px var(--secondary-text-color);
+            transition: 0.2s ease-out;
+
+       }
+ 
+       .primary-button:hover {
+            background-color: var(--accent-color-dark);
+       }
+
+       .secondary-button {
+            border: 0.5px solid var(--secondary-text-color);
+            border-radius: 6px;
+            padding: 12px 24px;
+            font-weight: 700;
+            color: var(--primary-text-color);
+            transition: 0.2s ease-out;
+
+       }
+
+       .secondary-button:hover {
+            border-color: var(--accent-color);
+            color: var(--accent-color) !important;
+
+       }
+
+       /* top banner */
+
+       .top-banner {
+            background-color: #4fb3d4;
+       }
+
+       .main-nav {
+            justify-content: space-between;
+       }
+
+       .company-logo img {
+            width: 200px;
+       }
+
+       .nav-links {
+            flex-basis: 720pxs;
+       }
+
+       .nav-links ul {
+            justify-content: end;
+            gap: 40px;
+       }
+
+
+
+      .banner-text{
+            color: white;
+            padding: 15px 30px;
+            text-align: center;
+      }
+
+
+      /* header-section */
+      header {
+          padding: 2px var(--padding-inline-section) 0;
+      }
+
+      .header-section {
+          justify-content: center;
+          gap: 50px;
+      }
+
+      
+      .header-left {
+          max-width: 40vw;
+      }
+
+      .header-left h1 {
+          margin-top: 20px;
+      }
+
+      .get-started-btn {
+          margin-top: 20px;
+      }
+
+      .header-right img {
+          width: 450px;
+      }
+
+
+
+     .companies-header {
+          text-align: center;
+          margin-block: 20px;
+          color: var(--primary-text-color)
+     }
+
+     .logos {
+          justify-content: space-between;
+     }
+
+     .logo {
+          height: 50px;
+          
+     }
+
+      /* feature-section */
+
+      .features-section {
+          padding: 80px var(--padding-inline-section) 0;
+      }
+
+      .features-header {
+          text-align: center;
+      }
+
+      .features-heading {
+          margin-bottom: 20px;
+      }
+
+      .features-area {
+          flex-wrap: wrap;
+          justify-content: space-between;
+          gap: 40px;
+          margin-top: 20px;
+      }
+
+      .features-card {
+          flex-direction: column;
+          gap: 20px;
+          max-width: 30%;
+          text-align: center;
+     }
+     
+</style> 
+
+</head>
+<body>
+     
+       <!--top banner-->  
+
+      <div class="top-banner">
+            <div class="container">
+            <div class="small-bold-text banner-text">New to Usability Hub: Open and Closed card sorting</div>
+      </div>
+</div>
+
+     <!--Nav Bar-->
+      <nav>
+            <div class="container main-nav flex">
+               <a href="#" class="company-logo">
+                  <img src="pngwing.com (5).png" alt="Your Company">   
+            </a>
+            <div class="nav-links">
+                <ul class="flex">
+                  <li><a href="#" class="hover-links">Products</a></li>
+                  <li><a href="#" class="hover-links">Customers</a></li>
+                  <li><a href="#" class="hover-links">Pricing</a></li>
+                  <li><a href="#" class="hover-links">Resources</a></li>
+                  <li><a href="#" class="hover-links secondary-button">Sign in</a></li>
+                  <li><a href="#" class="hover-links primary-button">Sign up</a></li>
+                </ul>
+            </div>
+      </nav>
+
+      <!--Header section-->
+      <header>
+          <div class="container header-section flex">
+          <div class="header-left">
+                <h1>Design Confidently</h1>
+          <p>Shopify is a remote user reserch platform that takes the guesswork out of design decision by validation them with their real user</p>
+          <a class="primary-button get-started-btn" href="#">Get Started</a> 
+     </div>
+          <div class="header-right">
+               <img src="19199035.jpg" alt="hero image">
+          </div>
+     </div>
+      </header>
+
+      <!--Company section-->
+      <section class="companies section">
+          <div class="container">
+               <div class="small-bold-text companies-header">The World best companies rely on shopify to make better design decisions.</div>
+               <div class="logos flex">
+                    <img class="logo" src="pngwing.com (6).png" alt="">
+                    <img class="logo" src="pngwing.com (10).png" alt="">
+                    <img class="logo" src="pngwing.com (5).png" alt="">
+                    <img class="logo" src="pngwing.com (7).png" alt="">
+                    <img class="logo" src="pngwing.com (8).png" alt="">
+                    <img class="logo" src="pngwing.com (9).png" alt="">
+               </div>
+               </div>
+      </section>
+
+     <!--Feature Section-->
+
+      <section class="features-section">
+          <div class="container">
+               <div class="features-header">
+                    <h2 class="features-heading">Your User research Swiss Army Knife</h2>
+                    <a class="secondary-button" href="#">See all features <i class="fa-solid fa-right-long"></i></a>
+               </div>
+               <div class="features-area flex">
+                    <div class="features-card flex">
+                      <img src="icons8-horse-64.png" alt="">
+                      <h3>Card Sorting</h3>
+                      <p>Discover how people group and label information</p>
+                      <a class="secondary-button" href="#">Learn More <i class="fa-solid fa-right-long"></i></a>
+
+                    </div>
+                    <div class="features-card flex">
+                      <img src="icons8-horse-64.png" alt="">
+                      <h3>Card Sorting</h3>
+                      <p>Discover how people group and label information</p>
+                      <a class="secondary-button" href="#">Learn More <i class="fa-solid fa-right-long"></i></a>
+
+                    </div>
+                    <div class="features-card flex">
+                      <img src="icons8-horse-64.png" alt="">
+                      <h3>Card Sorting</h3>
+                      <p>Discover how people group and label information</p>
+                      <a class="secondary-button" href="#">Learn More <i class="fa-solid fa-right-long"></i></a>
+
+                    </div>
+                    <div class="features-card flex">
+                      <img src="icons8-horse-64.png" alt="">
+                      <h3>Card Sorting</h3>
+                      <p>Discover how people group and label information</p>
+                      <a class="secondary-button" href="#">Learn More <i class="fa-solid fa-right-long"></i></a>
+
+                    </div>
+                    <div class="features-card flex">
+                      <img src="icons8-horse-64.png" alt="">
+                      <h3>Card Sorting</h3>
+                      <p>Discover how people group and label information</p>
+                      <a class="secondary-button" href="#">Learn More <i class="fa-solid fa-right-long"></i></a>
+
+                    </div>
+                    <div class="features-card flex">
+                      <img src="icons8-horse-64.png" alt="">
+                      <h3>Card Sorting</h3>
+                      <p>Discover how people group and label information</p>
+                      <a class="secondary-button" href="#">Learn More <i class="fa-solid fa-right-long"></i></a>
+
+                    </div>
+               </div>
+          </div>
+      </section>
+
+      <section class="big-feature section"></section>
+      <section class="big-feature section"></section>
+      <section class="big-feature section"></section>
+
+      <section class="example-section"></section>
+
+      <section class="cta-section"></section>
+
+      <footer></footer>
+      <div class="sub-footer"></div>
+
+
+
+<script src="https://kit.fontawesome.com/da088e14cb.js" crossorigin="anonymous"></script>         
+</body>
+</html>
